@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Paithiyakariii 💗</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff4d88,#ffb347);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+color:white;
+text-align:center;
+}
+.container{padding:20px;}
+h1{
+font-size:45px;
+animation:zoom 2s infinite;
+}
+img{
+width:220px;
+height:220px;
+border-radius:50%;
+border:6px solid white;
+margin-top:20px;
+display:none;
+object-fit:cover;
+box-shadow:0 0 25px white;
+}
+#message{
+display:none;
+font-size:20px;
+margin-top:20px;
+line-height:1.7;
+}
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff2d75;
+cursor:pointer;
+margin-top:20px;
+}
+@keyframes zoom{
+50%{transform:scale(1.1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💗 Paithiyakariii 💗</h1>
+
+<p>Someone has a special surprise for you... 🎁</p>
+
+<button onclick="showSurprise()">Touch Me ❤️</button>
+
+<img src="photo.jpg" id="photo">
+
+<div id="message">
+<h2>🎂 Happy Birthday 🎂</h2>
+
+<p>
+Unna ippadi dhaan koopidanum... appo dhaan nee sirippa. 🤭💗<br><br>
+
+Nee enakku romba special. ❤️<br><br>
+
+Un sirippu eppovum ippadiye irukkanum.<br>
+Un kanavugal ellam nijamaaganum. ✨<br><br>
+
+Yedhu nadandhaalum...
+<strong>Neethaan en favourite Paithiyakariii.</strong> 💖<br><br>
+
+🎉 Happy Birthday 🎉
+</p>
+
+</div>
+
+</div>
+
+<script>
+function showSurprise(){
+document.getElementById("photo").style.display="block";
+document.getElementById("message").style.display="block";
+
+for(let i=0;i<100;i++){
+let heart=document.createElement("div");
+heart.innerHTML="💖";
+heart.style.position="absolute";
+heart.style.left=Math.random()*100+"vw";
+heart.style.top="-20px";
+heart.style.fontSize=(20+Math.random()*20)+"px";
+heart.style.animation="fall 4s linear forwards";
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),4000);
+}
+}
+
+const style=document.createElement("style");
+style.innerHTML=`
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+}`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>
